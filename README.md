@@ -7,7 +7,7 @@
 
 # Hi, I'm Ant 👋
 
-🤖 **Deep in vibe-coding mode** | 🫶🏻 **Builder who loves Ethereum, Privacy & DeFi** | 🚀 **Clawify Founder, Ex-Memeland SC Lead & Uniswap Dev Sup**
+🤖 **Deep in vibe-coding mode** | 🫶🏻 **Builder who loves Ethereum, Privacy & DeFi** | 🚀 **Clawify Founder**, **Ex: Smart Contract Lead @Memeland, Dev Rel @Uniswap**
 
 > AI is offensive but humanity will enjoy rapid technological advancement, while Blockchain & Crypto are defensive and they will empower people to protect themselves from suppression of any basic rights.
 
