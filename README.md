@@ -17,6 +17,7 @@
 ![Ethereum](https://img.shields.io/badge/-EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
 - **[Clawify](https://clawify.dev)** – Make deployment for Openclaw on VPS easy af and 100% controlled by user.
+- **[揾食 Tinder](https://eat.clawify.dev)** – A Tinder-style restaurant picker for Hong Kong.
 - **[Studio](https://studio.clawify.dev)** – Edit social post content like Canva but from any AI-generated design. 
 - **[好路數](https://discount.clawify.dev/)** – Aggregates the latest deals and discounts across Hong Kong into a single, clean interface. Covers food, shopping, hotels, travel, and supermarkets.
 - **[港聞講乜](https://news.clawify.dev/)** – Aggregates latest news published by Hong Kong local medias into a single, clean interface.
