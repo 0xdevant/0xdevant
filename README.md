@@ -27,12 +27,12 @@
 
 ## Current Projects
 
-- **[Web3Privacy](https://github.com/web3privacy/)** – Explorer, data, personal stack; privacy-focused tooling and research.
 - **[ERC8027](https://github.com/0xdevant/ERC8027)** – EIP on Subscription NFTs: manual & recurring subscription via EIP-712 signature for ERC721
-- **[facts.hype](https://github.com/0xdevant/facts-hype)** – Decentralized market resolution system for real-world events
 
 ### Legacy Work
 
+- **[Web3Privacy](https://github.com/web3privacy/)** – Explorer, data, personal stack; privacy-focused tooling and research.
+- **[facts.hype](https://github.com/0xdevant/facts-hype)** – Decentralized market resolution system for real-world events
 - **[liquidity-launcher-strategies](https://github.com/0xdevant/liquidity-launcher-strategies)** – Strategy contracts built on top of Uniswap [Liquidity Launcher](https://github.com/Uniswap/liquidity-launcher) 
 - **[doppler-v4-hooks](https://github.com/0xdevant/doppler-v4-hooks)** – Uniswap v4 hooks built on top of [Doppler](https://github.com/whetstoneresearch/doppler) 
 - **[autoMate-contracts](https://github.com/0xdevant/autoMate-contracts)** – Uniswap v4 hook: bounty + scheduled on-chain task execution by keeper network (swappers)
