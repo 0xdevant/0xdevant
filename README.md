@@ -24,7 +24,7 @@ One-click deploy your own private AI agents, no terminal needed. Self-host free 
 
 ---
 
-## Current Side Projects
+### Current Side Projects
 
 - **[揾食 Tinder](https://eat.clawify.dev)**: A Tinder-style restaurant picker for Hong Kong.
 - **[Studio](https://studio.clawify.dev)**: Edit social post content like Canva but from any AI-generated design. 
