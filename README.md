@@ -16,31 +16,35 @@
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/-EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
-- **[Clawify](https://clawify.dev)** – Make deployment for Openclaw on VPS easy af and 100% controlled by user.
-- **[揾食 Tinder](https://eat.clawify.dev)** – A Tinder-style restaurant picker for Hong Kong.
-- **[Studio](https://studio.clawify.dev)** – Edit social post content like Canva but from any AI-generated design. 
-- **[好路數](https://discount.clawify.dev/)** – Aggregates the latest deals and discounts across Hong Kong into a single, clean interface. Covers food, shopping, hotels, travel, and supermarkets.
-- **[港聞講乜](https://news.clawify.dev/)** – Aggregates latest news published by Hong Kong local medias into a single, clean interface.
-- **[Insights](https://seo.clawify.dev/)** – Provides LLM-based SEO, market, competitor, web performance analysis and a prioritized, implementation-ready plan to improve your site and conversions.
+### 🚀 Building [Clawify](https://clawify.dev)
+One-click deploy your own private AI agents, no terminal needed. Self-host free or let us host it.
+- **[Bella](https://clawify.dev/hk/store-agent)**: AI shop assistant that answers from your own products
+- **[溫書鳥](https://clawify.dev/hk/ai-tutor)**: AI study buddy for Hong Kong students
+- **[社交達人](https://clawify.dev/hk/creator)**: Finds news and drafts social posts in your voice
 
 ---
 
-## Current Projects
+## Current Side Projects
 
-- **[ERC8027](https://github.com/0xdevant/ERC8027)** – EIP on Subscription NFTs: manual & recurring subscription via EIP-712 signature for ERC721
+- **[揾食 Tinder](https://eat.clawify.dev)**: A Tinder-style restaurant picker for Hong Kong.
+- **[Studio](https://studio.clawify.dev)**: Edit social post content like Canva but from any AI-generated design. 
+- **[好路數](https://discount.clawify.dev/)**: Aggregates the latest deals and discounts across Hong Kong into a single, clean interface. Covers food, shopping, hotels, travel, and supermarkets.
+- **[港聞講乜](https://news.clawify.dev/)**: Aggregates latest news published by Hong Kong local medias into a single, clean interface.
+- **[Insights](https://seo.clawify.dev/)**: Provides LLM-based SEO, market, competitor, web performance analysis and a prioritized, implementation-ready plan to improve your site and conversions.
 
 ### Legacy Work
 
-- **[Web3Privacy](https://github.com/web3privacy/)** – Explorer, data, personal stack; privacy-focused tooling and research.
-- **[facts.hype](https://github.com/0xdevant/facts-hype)** – Decentralized market resolution system for real-world events
-- **[liquidity-launcher-strategies](https://github.com/0xdevant/liquidity-launcher-strategies)** – Strategy contracts built on top of Uniswap [Liquidity Launcher](https://github.com/Uniswap/liquidity-launcher) 
-- **[doppler-v4-hooks](https://github.com/0xdevant/doppler-v4-hooks)** – Uniswap v4 hooks built on top of [Doppler](https://github.com/whetstoneresearch/doppler) 
-- **[autoMate-contracts](https://github.com/0xdevant/autoMate-contracts)** – Uniswap v4 hook: bounty + scheduled on-chain task execution by keeper network (swappers)
-- **[DeInsur](https://github.com/0xdevant/DeInsur)** – Decentralized insurance protocol
-- **[pain](https://github.com/0xdevant/pain)** – pump.fun-style token launchpad for EVM
-- **[single-nft-auction](https://github.com/0xdevant/single-nft-auction)** – Single NFT auction smart contract
-- **[mint-it](https://github.com/0xdevant/mint-it)** – NFT marketplace: discover, collect, mint, sell (ERC721 & ERC1155)
-- **[dot-liquid-staking](https://github.com/0xdevant/dot-liquid-staking)** Liquid staking for $DOT on Astar
+- **[ERC8027](https://github.com/0xdevant/ERC8027)**: EIP on Subscription NFTs: manual & recurring subscription via EIP-712 signature for ERC721
+- **[Web3Privacy](https://github.com/web3privacy/)**: Explorer, data, personal stack; privacy-focused tooling and research.
+- **[facts.hype](https://github.com/0xdevant/facts-hype)**: Decentralized market resolution system for real-world events
+- **[liquidity-launcher-strategies](https://github.com/0xdevant/liquidity-launcher-strategies)**: Strategy contracts built on top of Uniswap [Liquidity Launcher](https://github.com/Uniswap/liquidity-launcher) 
+- **[doppler-v4-hooks](https://github.com/0xdevant/doppler-v4-hooks)**: Uniswap v4 hooks built on top of [Doppler](https://github.com/whetstoneresearch/doppler) 
+- **[autoMate-contracts](https://github.com/0xdevant/autoMate-contracts)**: Uniswap v4 hook: bounty + scheduled on-chain task execution by keeper network (swappers)
+- **[DeInsur](https://github.com/0xdevant/DeInsur)**: Decentralized insurance protocol
+- **[pain](https://github.com/0xdevant/pain)**: pump.fun-style token launchpad for EVM
+- **[single-nft-auction](https://github.com/0xdevant/single-nft-auction)**: Single NFT auction smart contract
+- **[mint-it](https://github.com/0xdevant/mint-it)**: NFT marketplace: discover, collect, mint, sell (ERC721 & ERC1155)
+- **[dot-liquid-staking](https://github.com/0xdevant/dot-liquid-staking)**: Liquid staking for $DOT on Astar
 
 <!-----
 
