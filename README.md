@@ -17,10 +17,10 @@
 ![Ethereum](https://img.shields.io/badge/-EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
 ### 🚀 Building [Clawify](https://clawify.dev)
-One-click deploy your own private AI agents, no terminal needed. Self-host free or let us host it.
-- **[Bella](https://clawify.dev/hk/store-agent)**: AI shop assistant that answers from your own products
-- **[溫書鳥](https://clawify.dev/hk/ai-tutor)**: AI study buddy for Hong Kong students
-- **[社交達人](https://clawify.dev/hk/creator)**: Finds news and drafts social posts in your voice
+
+Clawify is a private AI assistant that runs on your Mac, even offline.
+
+Ask “Which contracts expire in the next 60 days?” and it links each date to the page it came from. You can set it to check again every Monday.
 
 ---
 
