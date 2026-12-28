@@ -18,7 +18,9 @@
 
 ### 🚀 Building [Clawify](https://clawify.dev)
 
-Clawify is a **private, local-first LLM harness**. You choose the model, the tools it can use, and the files it can read. Inference and persistent memory stay on your own hardware.
+I'm building **private AI infrastructure that you own and control.**
+
+Clawify is a local-first LLM harness that brings together models, persistent memory, tools, and agents on your own hardware. Switch models, keep your context, and decide what your AI can access.
 
 ---
 
