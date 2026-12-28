@@ -18,9 +18,7 @@
 
 ### 🚀 Building [Clawify](https://clawify.dev)
 
-Clawify is a private AI assistant that runs on your Mac, even offline.
-
-Ask “Which contracts expire in the next 60 days?” and it links each date to the page it came from. You can set it to check again every Monday.
+Clawify is a **private, local-first LLM harness**. You choose the model, the tools it can use, and the files it can read. Inference and persistent memory stay on your own hardware.
 
 ---
 
